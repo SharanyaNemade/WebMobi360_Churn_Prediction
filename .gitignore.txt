@@ -1,0 +1,90 @@
+# ==============================
+
+# Python cache files
+
+# ==============================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# ==============================
+
+# Virtual environments
+
+# ==============================
+
+venv/
+env/
+ENV/
+.venv/
+
+# ==============================
+
+# Jupyter Notebook checkpoints
+
+# ==============================
+
+.ipynb_checkpoints/
+
+# ==============================
+
+# IDE folders
+
+# ==============================
+
+.idea/
+.vscode/
+
+# ==============================
+
+# System files
+
+# ==============================
+
+.DS_Store
+Thumbs.db
+
+# ==============================
+
+# Temporary / logs
+
+# ==============================
+
+*.log
+*.tmp
+*.swp
+
+# ==============================
+
+# Python build files
+
+# ==============================
+
+build/
+dist/
+*.egg-info/
+
+# ==============================
+
+# Model training artifacts (optional)
+
+# Keep these if required for deployment
+
+# ==============================
+
+# Uncomment if you DO NOT want to upload models
+
+# *.pkl
+
+# *.joblib
+
+# ==============================
+
+# Dataset (optional)
+
+# Uncomment if dataset is large
+
+# ==============================
+
+# *.csv
